@@ -1,0 +1,2 @@
+experiment,training_dataset,testing_dataset,model,checkpoint_epoch,test_images,accuracy,roc_auc,macro_f1,weighted_f1,confusion_matrix
+Day 28 - Cross-Dataset Generalization,CIFAKE,140k Faces,Fine-tuned ResNet50,2,20000,0.4949,0.38529077,0.3631,0.3631,"[[9498, 502], [9600, 400]]"

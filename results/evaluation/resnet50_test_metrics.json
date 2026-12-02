@@ -1,0 +1,9 @@
+{
+    "Model": "ResNet50",
+    "Test_Images": 20000,
+    "Accuracy": 0.9751,
+    "Precision": 0.9818458417849899,
+    "Recall": 0.9681,
+    "F1_Score": 0.9749244712990937,
+    "ROC_AUC": 0.9974425700000003
+}

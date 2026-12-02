@@ -1,0 +1,11 @@
+Image Index,Actual Class,Predicted Class,Correct Prediction
+0,FAKE,FAKE,True
+2499,FAKE,FAKE,True
+4999,FAKE,FAKE,True
+7499,FAKE,FAKE,True
+9999,FAKE,FAKE,True
+10000,REAL,REAL,True
+12499,REAL,REAL,True
+14999,REAL,REAL,True
+17499,REAL,REAL,True
+19999,REAL,FAKE,False

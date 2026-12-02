@@ -1,0 +1,103 @@
+{
+    "project": "GenDetect",
+    "experiment": "Day 29 - Combined Robustness Comparison",
+    "baseline_accuracy": 97.51,
+    "experiments": {
+        "Brightness": [
+            {
+                "Experiment": "Brightness",
+                "Factor": 0.5,
+                "Accuracy": 95.69,
+                "Accuracy Drop": 1.8199999999999927
+            },
+            {
+                "Experiment": "Brightness",
+                "Factor": 0.7,
+                "Accuracy": 96.64,
+                "Accuracy Drop": 0.8699999999999903
+            },
+            {
+                "Experiment": "Brightness",
+                "Factor": 1.0,
+                "Accuracy": 97.51,
+                "Accuracy Drop": 0.0
+            },
+            {
+                "Experiment": "Brightness",
+                "Factor": 1.3,
+                "Accuracy": 96.195,
+                "Accuracy Drop": 1.3149999999999975
+            },
+            {
+                "Experiment": "Brightness",
+                "Factor": 1.5,
+                "Accuracy": 93.82,
+                "Accuracy Drop": 3.689999999999984
+            }
+        ],
+        "Contrast": [
+            {
+                "Experiment": "Contrast",
+                "Factor": 0.5,
+                "Accuracy": 92.985,
+                "Accuracy Drop": 4.524999999999992
+            },
+            {
+                "Experiment": "Contrast",
+                "Factor": 0.7,
+                "Accuracy": 96.29,
+                "Accuracy Drop": 1.2199999999999989
+            },
+            {
+                "Experiment": "Contrast",
+                "Factor": 1.0,
+                "Accuracy": 97.51,
+                "Accuracy Drop": 0.0
+            },
+            {
+                "Experiment": "Contrast",
+                "Factor": 1.3,
+                "Accuracy": 96.54,
+                "Accuracy Drop": 0.9699999999999848
+            },
+            {
+                "Experiment": "Contrast",
+                "Factor": 1.5,
+                "Accuracy": 95.84,
+                "Accuracy Drop": 1.6699999999999875
+            }
+        ],
+        "Color": [
+            {
+                "Experiment": "Color",
+                "Factor": 0.0,
+                "Accuracy": 88.46,
+                "Accuracy Drop": 9.04
+            },
+            {
+                "Experiment": "Color",
+                "Factor": 0.5,
+                "Accuracy": 97.07,
+                "Accuracy Drop": 0.44
+            },
+            {
+                "Experiment": "Color",
+                "Factor": 1.0,
+                "Accuracy": 97.51,
+                "Accuracy Drop": 0.0
+            },
+            {
+                "Experiment": "Color",
+                "Factor": 1.5,
+                "Accuracy": 97.16,
+                "Accuracy Drop": 0.35
+            },
+            {
+                "Experiment": "Color",
+                "Factor": 2.0,
+                "Accuracy": 96.76,
+                "Accuracy Drop": 0.75
+            }
+        ]
+    }
+}

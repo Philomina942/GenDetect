@@ -1,0 +1,6 @@
+Metric,Custom CNN,ResNet50
+Accuracy,0.93855,0.9751
+Precision,0.937108,0.981846
+Recall,0.9402,0.9681
+F1-score,0.938651,0.974924
+ROC-AUC,,0.997443

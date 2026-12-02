@@ -231,4 +231,5 @@ data/processed/*
 
 # VS Code settings
 .vscode/
-git remote -v
+# Dataset and upload archives
+*.zip

@@ -1,0 +1,21 @@
+GenDetect - Grad-CAM Sample Evaluation
+========================================
+Sample Size: 10
+Accuracy: 90.00%
+Precision: 100.00%
+Recall: 80.00%
+F1-Score: 88.89%
+
+Confusion Matrix:
+[[5 0]
+ [1 4]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        FAKE       0.83      1.00      0.91         5
+        REAL       1.00      0.80      0.89         5
+
+    accuracy                           0.90        10
+   macro avg       0.92      0.90      0.90        10
+weighted avg       0.92      0.90      0.90        10
