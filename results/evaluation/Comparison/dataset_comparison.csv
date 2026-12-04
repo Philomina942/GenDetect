@@ -1,0 +1,3 @@
+Dataset,Accuracy (%),FAKE Recall (%),REAL Recall (%),Macro F1 (%)
+CIFAKE,97.50999999999999,98.21,96.81,97.50987798402122
+140k Faces,49.49,94.98,4.0,36.31
