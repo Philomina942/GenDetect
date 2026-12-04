@@ -142,37 +142,6 @@ GenDetect/
 └── README.md
 ```
 
-## Installation and Setup
-
-Clone the repository:
-
-```bash
-git clone https://github.com/Philomina942/GenDetect.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd GenDetect
-```
-
-Create a virtual environment:
-
-```bash
-python -m venv venv
-```
-
-Activate the environment on Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
 
 **Note:** Dataset files and trained model checkpoint files are excluded from this public repository. They must be obtained separately to reproduce the experiments or run model inference.
 
