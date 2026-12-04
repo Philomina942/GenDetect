@@ -24,11 +24,11 @@ The project uses two datasets:
 
 A dataset containing real and AI-generated images.
 
-**2. 140k Faces**
+**2. 140k Real and Fake Faces**
 
 A dataset containing real and AI-generated face images.
 
-Both datasets were explored, inspected and preprocessed before model evaluation.
+Both datasets were explored, inspected and preprocessed before model training and evaluation.
 
 Preprocessing included image resizing, normalization and training data augmentation.
 
@@ -52,7 +52,25 @@ A pretrained ResNet50 architecture fine-tuned to distinguish real and AI-generat
 | F1-score | 93.87% | 97.49% |
 | ROC-AUC | Not available | 99.74% |
 
-**Result:** Fine-tuned ResNet50 outperformed the custom CNN across all four directly comparable classification metrics.
+**Result:** Fine-tuned ResNet50 outperformed the custom CNN across all four directly comparable classification metrics on the original model comparison evaluation.
+
+## Cross-Dataset Fine-Tuning Experiment
+
+An additional experiment was conducted by fine-tuning the existing ResNet50 checkpoint using the 140k Real and Fake Faces training dataset.
+
+### Fine-tuned Model Results
+
+| Evaluation | Accuracy |
+|---|---:|
+| 140k Faces Validation | 98.12% |
+| 140k Faces Test | 97.97% |
+| CIFAKE Test | 54.12% |
+
+The fine-tuned model showed strong performance on the 140k Faces dataset but experienced a substantial reduction in performance on CIFAKE.
+
+This experiment highlights the challenge of cross-dataset generalization and the impact of dataset differences on deep learning model performance.
+
+The original ResNet50 checkpoint and the additionally fine-tuned checkpoint are maintained as separate experimental models.
 
 ## Robustness Experiments
 
@@ -94,29 +112,28 @@ This provides a visual approach to investigating which image regions contribute 
 ```text
 GenDetect/
 │
+├── app/
+│   ├── app.py
+│   ├── model.py
+│   ├── preprocessing.py
+│   └── test_cifake_predictions.py
+│
 ├── data/
 │   ├── raw/
 │   └── processed/
 │
 ├── docs/
-│   └── Day22_Model_Comparison.md
-│
 ├── experiments/
-│   └── Day21_Experimental_Analysis.ipynb
-│
 ├── models/
-│
 ├── notebooks/
-│   └── dataset_analysis/
-│
 ├── results/
+│   ├── evaluation/
+│   ├── explainability/
 │   ├── blur_robustness/
 │   ├── JPEG_Robustness/
 │   ├── Brightness_Robustness/
 │   ├── Contrast_Robustness/
 │   ├── Color_Robustness/
-│   ├── evaluation/
-│   ├── explainability/
 │   └── model_comparison/
 │
 ├── src/
@@ -159,7 +176,7 @@ pip install -r requirements.txt
 
 **Note:** Dataset files and trained model checkpoint files are excluded from this public repository. They must be obtained separately to reproduce the experiments or run model inference.
 
----
+## Project Information
 
 **Project:** GenDetect
 
